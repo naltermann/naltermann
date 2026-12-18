@@ -15,11 +15,12 @@ In Priorism, you provide for everyone who asks and gain status.
 ### QuestHub V2 - Post-AI (Flutter/Jaspr/Dart/Nodejs)
 *Status: **In Development***
 
-QuestHub, in its current unreleased form, is build to integrate the ESSP Network as its primary marketplace "Payment Method" and aims to incentivize the adoption of Priorism among businesses and people through Discount-Subsidy Programs.
+QuestHub, in its current unreleased form, is integrating the ESSP Network underneath a workspace and marketplace front, to anonymously verify human users, facilitate economic activity and seamlessly use the ESSP Network as "Payment Method" with the same account.
 
-It features a decision-making, spec-writing, management workspace, offering advanced activity- and resource-tracking, for personal use and collaboration of human users and AI-agents, that seamlessly integrates recommendations and statistics to see what people actually want, what solutions are working, and to find customers or business partners.
+The workspace features AI-powered decision-making, goal/demand/ticket-tracking, spec-writing and management tools and dashboards, offering advanced activity- and resource-tracking, for personal use and collaboration of human users and AI-agents.
+It shows you what people actually want and where they are, what solutions are working, and helps you find customers or business partners.
 
-Based on unique, plausible and coherent user activity, QuestHub also aims to verify online users and provide an anonymous Proof-of-Humanity API that the ESSP Network can rely on. 
+It aims offer an API for human verification online and uses its workspace profits to fund a special incentive program for the adoption of 'QuestHub Pay' as preferred "Payment Method" to allow entities to earn 'Economic Score' by offering discounted goods and services with the opportunity to increase or maintain equal profits at the same time. 
 
 ---
 
