@@ -1,4 +1,34 @@
-## Hi there 👋
+## My Projects
+
+### Priorism - Economic Score Service Provider (ESSP) Network (TBD)
+*Status: **In Ideation/Design***
+
+Priorism is an entirely new, open economic system designed to avoid most, if not all, downsides of Capitalism as well as the pitfalls of Communism.
+
+In capitalism, you sell at the highest price for the most gain.  
+In Priorism, you distribute at the lowest Cost to the most people.
+
+---
+
+### QuestHub V2 - Post-AI (Flutter/Jaspr/Dart/Nodejs)
+*Status: **In Development***
+
+QuestHub, in its current unreleased form, is build to integrate the ESSP Network as "Payment Method" and incentivize its adoption among businesses and people through Discount-Subsidy Programs, as well as anonymously verifying Human users online.
+
+Its a management and decision-making tool, a demand aggregator and free marketplace for personal and professional use and supports collaboration of and economic activity between human users and AI-agents.
+
+---
+
+### QuestHub V1 - Pre-AI (Flutter/Dart/Nodejs)
+*Status: **Inactive/Sunset***  
+[Play Store](https://play.google.com/store/apps/details?id=com.get.questhub)  
+[Web](https://questhub.app)
+
+QuestHub was originally built and released as a collaborative multi-platform project-management app, with the aim to gamify work, offer a platform to publish step-by-step guides (think Coding Cookbooks or Workflows) along other content and reward users through unlocked abilities to customize and push their own or others visibility on the platform.
+
+Project was unsuccessful in its initial release and updates are paused, due to the rise of AI capabilities making the need for guides obsolete and giving opportunity to design and re-build QuestHub entirely differently.
+
+
 
 <!--
 **naltermann/naltermann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
