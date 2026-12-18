@@ -20,7 +20,7 @@ QuestHub, in its current unreleased form, is integrating the ESSP Network undern
 The workspace features AI-powered decision-making, goal/demand/ticket-tracking, spec-writing and management tools and dashboards, offering advanced activity- and resource-tracking, for personal use and collaboration of human users and AI-agents.
 It shows you what people actually want and where they are, what solutions are working, and helps you find customers or business partners.
 
-It aims to offer an API for anonymous Proof-of-Humanity verification online and uses its workspace profits to fund a special incentive program for the adoption of 'QuestHub Pay' as preferred "Payment Method" to allow entities to earn 'Economic Score' by offering discounted goods and services with the opportunity to increase or maintain equal profits at the same time. 
+It aims to offer an API for anonymous Proof-of-Humanity verification online and uses its workspace profits to fund a special incentive program for the adoption of 'QuestHub Pay' as preferred "Payment Method" and allow entities to earn 'Economic Score' by offering discounted goods and services with the opportunity to increase or maintain equal profits at the same time. 
 
 ---
 
