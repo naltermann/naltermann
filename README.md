@@ -7,7 +7,7 @@ Priorism is an entirely new, open economic system designed to avoid most, if not
 
 In Communism, you distribute what you are given and gain nothing.  
 In Capitalism, you sell to those that can afford it and gain power.  
-In Priorism, you distribute to everyone who asks and gain status.
+In Priorism, you provide for everyone who asks and gain status.
 
 
 ---
