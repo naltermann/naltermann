@@ -15,7 +15,7 @@ In Priorism, you provide for everyone who asks and gain status.
 ### QuestHub V2 - Post-AI (Flutter/Jaspr/Dart/Nodejs)
 *Status: **In Development***
 
-QuestHub, in its current unreleased form, is build to integrate the ESSP Network as "Payment Method" and incentivize its adoption among businesses and people through Discount-Subsidy Programs, as well as anonymously verifying Human users online.
+QuestHub, in its current unreleased form, is build to integrate the ESSP Network as "Payment Method" and aims to incentivize its adoption among businesses and people through Discount-Subsidy Programs, as well as anonymously verifying Human users online.
 
 Its a management and decision-making tool, a demand aggregator and free marketplace for personal and professional use and supports collaboration of and economic activity between human users and AI-agents.
 
