@@ -17,7 +17,7 @@ In Priorism, you provide for everyone who asks and gain status.
 
 QuestHub, in its current unreleased form, is build to integrate the ESSP Network as "Payment Method" and aims to incentivize its adoption among businesses and people through Discount-Subsidy Programs, as well as anonymously verifying Human users online.
 
-It's a decision-making, spec-writing, management and activity-tracking workspace for personal use and collaboration of human users and AI-agents, that seamlessly integrates a demand-based, spec-driven recommendation system and a free-of-charge marketplace for everyone.
+It's a decision-making, spec-writing, management and activity-tracking workspace for personal use and collaboration of human users and AI-agents, that seamlessly integrates a demand- and outcome-based recommendation system and a free-of-charge marketplace for everyone.
 
 ---
 
