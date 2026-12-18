@@ -3,10 +3,12 @@
 ### Priorism - Economic Score Service Provider (ESSP) Network (TBD)
 *Status: **In Ideation/Design***
 
-Priorism is an entirely new, open economic system designed to avoid most, if not all, downsides of Capitalism as well as the pitfalls of Communism.
+Priorism is an entirely new, open economic system designed to avoid most, if not all, downsides of Capitalism and Communism.
 
-In capitalism, you sell at the highest price for the most gain.  
-In Priorism, you distribute at the lowest Cost to the most people.
+In Communism, you distribute what you are given and gain nothing.
+In Capitalism, you sell at the highest price for the most gain.  
+In Priorism, you distribute at the lowest Cost to the most people for the most gain.
+
 
 ---
 
