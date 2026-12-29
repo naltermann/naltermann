@@ -25,6 +25,7 @@ What QuestHub does:
 - Convert natural-language descriptions into hierarchical goal specifications and actionable plans in real-time.
 - Offer aggregate statistics, as well as voting and feedback channels for groups and communities.
 - Offer automatic spec- and todo-list generation and orchestration based on aggregated user success-rates or ratings.
+- Track goals, activities and inventories.
 - Connect goods and services with potential clients and customers through inventories and goals.
 
 QuestHub aims to 
