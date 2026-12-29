@@ -1,13 +1,14 @@
 ## My Projects
 
 ### Priorism - Economic Score Service Provider (ESSP) Network (TBD)
-*Status: **In Ideation/Design***
+*Status: **In Ideation/Design***  
+[Repository](https://github.com/naltermann/priorism)
 
-Priorism is an entirely new, open economic system designed to avoid most, if not all, downsides of Capitalism and Communism.
+Priorism is an entirely new, open economic system designed to improve the efficiency, fairness, stability and sustainability of the global economy.
 
-In Communism, you distribute what you are given and gain nothing.  
-In Capitalism, you sell to those that can afford it and gain power.  
-In Priorism, you provide for everyone who asks and gain status.
+> In Communism, you obey and gain nothing.  
+> In Capitalism, you compete and gain power.  
+> In Priorism, you cooperate and gain status.  
 
 
 ---
@@ -15,12 +16,25 @@ In Priorism, you provide for everyone who asks and gain status.
 ### QuestHub V2 - Post-AI (Flutter/Jaspr/Dart/Nodejs)
 *Status: **In Development***
 
-QuestHub, in its current unreleased form, is integrating the ESSP Network underneath a workspace and marketplace front, to anonymously verify human users, facilitate economic activity and seamlessly use the ESSP Network as "Payment Method" with the same account.
+QuestHub V2 is a dashboard, goal-, task- and inventory-management, and decision-making workspace for human/AI-agent collaboration.  
+It's accessible on multiple platforms and via MCP.
 
-The workspace features AI-powered decision-making, goal/demand/ticket-tracking, spec-writing and management tools and dashboards, offering advanced activity- and resource-tracking, for personal use and collaboration of human users and AI-agents.
-It shows you what people actually want and where they are, what solutions are working, and helps you find customers or business partners.
+What QuestHub does:
 
-It aims to offer an API for anonymous Proof-of-Humanity verification online and uses its workspace profits to fund a special incentive program for the adoption of 'QuestHub Pay' as preferred "Payment Method" and allow entities to earn 'Economic Score' by offering discounted goods and services with the opportunity to increase or maintain equal profits at the same time. 
+- Convert natural-language descriptions into goal specifications and actionable plans in real-time
+- Offer aggregate statistics and intelligent voting and feedback tools
+- Offer automatic dependency detection, spec- and todo-list generation based on user success-rates or ratings
+- Connect goods and services with potential clients and customers through inventories and goals.
+
+QuestHub aims to 
+
+- Anonymously verify human online users (Proof-of-Humanity) as a service,
+- Seamlessly interface with the [ESSP Network](https://github.com/naltermann/priorism) and facilitate economic activity using ES as an alternative to trade
+
+**The QuestHub Subsidy Program**
+
+QuestHub will use any profits to fund a special incentive program to organically transition the economy to [Priorism](https://github.com/naltermann/priorism).
+It incentivizes businesses to provide large discounts to their offerings to earn ES and the program subsidizes discounts for those with highest ES earned.
 
 ---
 
