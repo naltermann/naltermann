@@ -16,20 +16,22 @@ Priorism is an entirely new, open economic system designed to improve the effici
 ### QuestHub V2 - Post-AI (Flutter/Jaspr/Dart/Nodejs)
 *Status: **In Development***
 
-QuestHub V2 is a dashboard, goal-, task- and inventory-management, and decision-making workspace for human/AI-agent collaboration.  
-It's accessible on multiple platforms and via MCP.
+QuestHub V2 is a live dashboard, management, and decision-making workspace for human/AI-agent collaboration.  
+
+It's accessible on multiple platforms and via MCP. It works in in both directions - it can be used to manage AI-agents, or AI-agents can use it to provide an overview of their work.
 
 What QuestHub does:
 
-- Convert natural-language descriptions into goal specifications and actionable plans in real-time
-- Offer aggregate statistics and intelligent voting and feedback tools
-- Offer automatic dependency detection, spec- and todo-list generation based on user success-rates or ratings
+- Convert natural-language descriptions into hierarchical goal specifications and actionable plans in real-time.
+- Offer aggregate statistics, as well as voting and feedback channels for groups and communities.
+- Offer automatic spec- and todo-list generation and orchestration based on aggregated user success-rates or ratings.
 - Connect goods and services with potential clients and customers through inventories and goals.
 
 QuestHub aims to 
 
-- Anonymously verify human online users (Proof-of-Humanity) as a service,
-- Seamlessly interface with the [ESSP Network](https://github.com/naltermann/priorism) and facilitate economic activity using ES as an alternative to trade
+- Be a top-level workspace for rapid and smart overviews, management and decision-making of work.
+- Anonymously verify human online users (Proof-of-Humanity) as a service.
+- Seamlessly interface with the [ESSP Network](https://github.com/naltermann/priorism) and facilitate economic activity using ES as an alternative to trade.
 
 **The QuestHub Subsidy Program**
 
