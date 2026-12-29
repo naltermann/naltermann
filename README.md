@@ -18,7 +18,7 @@ Priorism is an entirely new, open economic system designed to improve the effici
 
 QuestHub V2 is a live dashboard, management, and decision-making workspace for human/AI-agent collaboration.  
 
-It's accessible on multiple platforms and via MCP. It works in in both directions - it can be used to manage AI-agents, or AI-agents can use it to provide an overview of their work.
+It's accessible on multiple platforms and via MCP. It works in in both directions - it can be used to manage teams and AI-agents, or AI-agents and teams can use it to provide an overview of their work.
 
 What QuestHub does:
 
