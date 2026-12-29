@@ -29,7 +29,7 @@ What QuestHub does:
 
 QuestHub aims to 
 
-- Be a top-level workspace for rapid and smart overviews, management and decision-making of work.
+- Be a top-level workspace for rapid and smart overviews, management and decision-making.
 - Anonymously verify human online users (Proof-of-Humanity) as a service.
 - Seamlessly interface with the [ESSP Network](https://github.com/naltermann/priorism) and facilitate economic activity using ES as an alternative to trade.
 
