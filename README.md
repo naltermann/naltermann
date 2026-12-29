@@ -1,7 +1,7 @@
 ## My Projects
 
 ### Priorism - Economic Score Service Provider (ESSP) Network (TBD)
-*Status: **In Ideation/Design***  
+*Status: **In Development***  
 [Repository](https://github.com/naltermann/priorism)
 
 Priorism is an entirely new, open economic system designed to improve the efficiency, fairness, stability and sustainability of the global economy.
