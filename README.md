@@ -42,7 +42,7 @@ Accessible through web, mobile, desktop and MCP.
 
 QuestHub intends to offer a special incentive program to organically transition the economy to [Priorism](https://github.com/naltermann/priorism).  
 It incentivizes businesses to provide large discounts to their offerings by letting them earn a relative amount of ES in return.  
-The program then fully or partially subsidizes discounts for those with highest ES earned.
+The program then fully or partially subsidizes discounts for those with highest ES earned, funded by cuts taken off discounted sales.
 
 ---
 
