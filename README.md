@@ -30,7 +30,7 @@ Accessible through web, mobile, desktop and MCP.
 - Automatic spec- and todo-list recommendations based on global and regional success-rates and feedback.
 - Convert casual descriptions into hierarchical goal specifications and actionable plans in real-time.
 - Automatic and conversational tracking of goal progress, activities and inventories.
-- Spec-driven search and offers for goods and services as well as payment processing for people and businesses.
+- Spec-driven search and offers of goods and services as well as payment processing for people and businesses.
 
 **QuestHub aims to**
 
