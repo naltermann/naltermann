@@ -26,11 +26,11 @@ Accessible through web, mobile, desktop and MCP.
 
 **What QuestHub does**
 
-- Globally (and regionally) aggregate human desires and feedback, for decision-making in teams, orgs, communities or life.
-- Automatic spec- and task-list recommendations based on global and regional success-rates and feedback.
+- Automatic and conversational tracking of goals, activities, inventories and dependencies.
+- Automatic and conversational scheduling and delegation.
+- Global (and regional) aggregation of human desires (specs) and feedback to facilitate decision-making.
 - Convert casual descriptions into hierarchical goal specifications and actionable plans in real-time.
-- Automatic and conversational orchestration and tracking of goal progress, activities and inventories.
-- Spec-driven search and offers of goods and services as well as payment processing for people and businesses.
+- Demand-based B2B and B2C marketplace for non-existent or custom goods and services, as well as payment processing.
 
 **QuestHub aims to**
 
