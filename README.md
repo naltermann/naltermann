@@ -16,23 +16,27 @@ Priorism is an entirely new, open economic system designed to improve the effici
 ### QuestHub V2 - Post-AI (Flutter/Jaspr/Dart/Nodejs)
 *Status: **In Development***
 
-QuestHub V2 is a live dashboard, management, and decision-making workspace for human/AI-agent collaboration.  
+QuestHub V2 is a global live dashboard, management space and marketplace for human/AI-agent cooperation and decision-making.  
 
-It's accessible on multiple platforms and via MCP. It works in in both directions - it can be used to manage teams and AI-agents, or AI-agents and teams can use it to provide an overview of their work.
+Accessible through web, mobile, desktop and MCP. 
+
+**Bi-directional use**
+- Manage teams and AI-agents, and
+- Let AI-agents and teams provide overviews of their work.
 
 What QuestHub does:
 
-- Convert natural-language descriptions into hierarchical goal specifications and actionable plans in real-time.
-- Offer aggregate statistics, as well as voting and feedback channels for groups and communities.
-- Offer automatic spec- and todo-list generation and orchestration based on aggregated user success-rates or ratings.
-- Track goals, activities and inventories.
-- Connect goods and services with potential clients and customers through inventories and goals.
+- Globally aggregate human desires and feedback, for discovery and decision-making in teams, orgs, groups, communities or personal life.
+- Automatic spec- and todo-list generation based on user success-rates and feedback.
+- Convert casual descriptions into hierarchical goal specifications and actionable plans in real-time.
+- Automatic and conversational tracking of goal progress, activities and inventories for AI-agents and teams.
+- Search goods and services by specifications, then buy and sell to consumers and businesses.
 
 QuestHub aims to 
 
-- Be a top-level workspace for rapid and smart overviews, management and decision-making.
-- Anonymously verify human online users (Proof-of-Humanity) as a service.
-- Seamlessly interface with the [ESSP Network](https://github.com/naltermann/priorism) and facilitate economic activity using ES as an alternative to trade.
+- Be a global live dashboard, management space and marketplace to facilitate economic activity.
+- Offer anonymous verification of human online users (Proof-of-Humanity) as a service.
+- Seamlessly integrate the [ESSP Network](https://github.com/naltermann/priorism) and offer ES as an alternative to trade.
 
 **The QuestHub Subsidy Program**
 
