@@ -27,7 +27,7 @@ Accessible through web, mobile, desktop and MCP.
 **What QuestHub does**
 
 - Globally (and regionally) aggregate human desires and feedback, for decision-making in teams, orgs, communities or life.
-- Automatic spec- and todo-list recommendations based on global and regional success-rates and feedback.
+- Automatic spec- and task-list recommendations based on global and regional success-rates and feedback.
 - Convert casual descriptions into hierarchical goal specifications and actionable plans in real-time.
 - Automatic and conversational tracking of goal progress, activities and inventories.
 - Spec-driven search and offers of goods and services as well as payment processing for people and businesses.
