@@ -40,7 +40,7 @@ Accessible through web, mobile, desktop and MCP.
 
 **The QuestHub Subsidy Program**
 
-QuestHub will use any profits to fund a special incentive program to organically transition the economy to [Priorism](https://github.com/naltermann/priorism).  
+QuestHub intends to offer a special incentive program to organically transition the economy to [Priorism](https://github.com/naltermann/priorism).  
 It incentivizes businesses to provide large discounts to their offerings by letting them earn a relative amount of ES in return.  
 The program then fully or partially subsidizes discounts for those with highest ES earned.
 
