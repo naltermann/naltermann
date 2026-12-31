@@ -26,11 +26,12 @@ Accessible through web, mobile, desktop and MCP.
 
 **What QuestHub does**
 
-- Automatic and conversational tracking of goals, activities, inventories and dependencies.
-- Automatic and conversational scheduling and delegation.
-- Global (and grouped) aggregation of human desires and feedback to facilitate decision-making.
-- Convert casual descriptions into hierarchical goal specifications and actionable plans in real-time.
-- Demand-based B2B and B2C marketplace for non-existent or custom goods and services, as well as payment processing.
+- Automatically and conversationally
+  - specify and plan goals and tasks
+  - track dependencies, activities, inventories and progress
+  - schedule and delegate.
+- Aggregate feedback and desires to facilitate decision-making.
+- Offer a demand-based B2B and B2C marketplace for non-existent or custom goods and services, as well as payment processing.
 
 **QuestHub aims to**
 
