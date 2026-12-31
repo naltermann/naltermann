@@ -21,18 +21,18 @@ QuestHub V2 is a global live dashboard, management space and marketplace for hum
 Accessible through web, mobile, desktop and MCP. 
 
 **Bi-directional use**
-- Manage teams and AI-agents, and
+- Manage teams and AI-agents, and/or
 - Let AI-agents and teams provide overviews of their work.
 
-What QuestHub does:
+**What QuestHub does**
 
-- Globally aggregate human desires and feedback, for discovery and decision-making in teams, orgs, groups, communities or personal life.
+- Globally aggregate human desires and feedback, for discovery and decision-making in teams, orgs, communities or life.
 - Automatic spec- and todo-list generation based on user success-rates and feedback.
 - Convert casual descriptions into hierarchical goal specifications and actionable plans in real-time.
 - Automatic and conversational tracking of goal progress, activities and inventories for AI-agents and teams.
 - Search goods and services by specifications, then buy and sell to consumers and businesses.
 
-QuestHub aims to 
+**QuestHub aims to**
 
 - Be a global live dashboard, management space and marketplace to facilitate economic activity.
 - Offer anonymous verification of human online users (Proof-of-Humanity) as a service.
