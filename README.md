@@ -27,7 +27,7 @@ Accessible through web, mobile, desktop and MCP.
 **What QuestHub does**
 
 - Automatically and conversationally
-  - specify and plan goals and tasks
+  - specify goals and plan tasks
   - track dependencies, activities, inventories and progress
   - schedule and delegate.
 - Aggregate feedback and desires to facilitate decision-making.
