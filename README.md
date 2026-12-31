@@ -28,7 +28,7 @@ Accessible through web, mobile, desktop and MCP.
 
 - Automatic and conversational tracking of goals, activities, inventories and dependencies.
 - Automatic and conversational scheduling and delegation.
-- Global (and regional) aggregation of human desires and feedback to facilitate decision-making.
+- Global (and grouped) aggregation of human desires and feedback to facilitate decision-making.
 - Convert casual descriptions into hierarchical goal specifications and actionable plans in real-time.
 - Demand-based B2B and B2C marketplace for non-existent or custom goods and services, as well as payment processing.
 
